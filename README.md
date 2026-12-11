@@ -29,6 +29,7 @@ kelly = {
 ![pgvector](https://img.shields.io/badge/pgvector-E9D5FF?style=flat-square)
 ![Docker](https://img.shields.io/badge/Docker-E9D5FF?style=flat-square)
 ![pytest](https://img.shields.io/badge/pytest-E9D5FF?style=flat-square)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-E9D5FF?style=flat-square)
 <table>
 <tr>
 <td width="33%" valign="top">
@@ -51,18 +52,18 @@ Predictive student retention platform combining machine learning, explainable in
 
 Selected to represent Apple Developer Academy Fortaleza at Graduation 2025.
 
-<a href="https://www.youtube.com/watch?v=EyDUia59L18)](https://youtu.be/EyDUia59L18?si=ehrytlhhwJ4FR_yc">learn more →</a>
+<a href="https://youtu.be/EyDUia59L18?si=ehrytlhhwJ4FR_yc">learn more →</a>
 <br> <br>
 </td>
 
 <td width="33%" valign="top">
 
-### **Movie Recommender**
-Recommendation API comparing Content-Based and Item-Based Collaborative Filtering with statistical evaluation and ranking metrics.
+### **CDC Retrieval**
+Retrieval over the Brazilian Consumer Defense Code: BM25, embeddings, hybrid fusion and reranking, evaluated on a held-out set (recall@5 0.42 → 0.73), with a CI that fails on regressions.
 
-![Python](https://img.shields.io/badge/Python-262626?style=flat-square) ![FastAPI](https://img.shields.io/badge/FastAPI-262626?style=flat-square) ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-262626?style=flat-square)
+![Python](https://img.shields.io/badge/Python-262626?style=flat-square) ![Embeddings](https://img.shields.io/badge/Embeddings-262626?style=flat-square) ![Reranking](https://img.shields.io/badge/Reranking-262626?style=flat-square) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-262626?style=flat-square)
 
-[view project →](https://github.com/kellyleticia/movie-recommender)
+[view project →](https://github.com/kellyleticia/cdc-assistant)
 
 </td>
 </tr>
