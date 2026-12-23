@@ -24,6 +24,7 @@ kelly = {
 ![LLMs](https://img.shields.io/badge/LLMs-E9D5FF?style=flat-square)
 ![RAG](https://img.shields.io/badge/RAG-E9D5FF?style=flat-square)
 ![AI Agents](https://img.shields.io/badge/AI%20Agents-E9D5FF?style=flat-square)
+![MCP](https://img.shields.io/badge/MCP-E9D5FF?style=flat-square)
 ![FastAPI](https://img.shields.io/badge/FastAPI-E9D5FF?style=flat-square)
 ![FAISS](https://img.shields.io/badge/FAISS-E9D5FF?style=flat-square)
 ![pgvector](https://img.shields.io/badge/pgvector-E9D5FF?style=flat-square)
@@ -34,13 +35,13 @@ kelly = {
 <tr>
 <td width="33%" valign="top">
 
-### Fashion RecoSys
+### PNCP MCP
 
-Content-based recommendation system powered by embeddings, vector search and FastAPI.
+MCP server that lets AI agents search Brazilian public tenders, reporting how much data each search actually scanned.
 
-`Python` `FAISS` `FastAPI`
+![Python](https://img.shields.io/badge/Python-262626?style=flat-square) ![MCP](https://img.shields.io/badge/MCP-262626?style=flat-square) ![pytest](https://img.shields.io/badge/pytest-262626?style=flat-square) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-262626?style=flat-square)
 
-<a href="https://github.com/kellyleticia/recsys-fashion">view project →</a>
+[view project →](https://github.com/kellyleticia/pncp-mcp)
 
 </td>
 
